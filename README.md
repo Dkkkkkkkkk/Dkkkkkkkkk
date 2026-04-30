@@ -1,16 +1,41 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Dkkkkkkkkk/Dkkkkkkkkk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center"><b> FERNANDES.DEV </b></h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <b>Front-end & Back-end | Segurança da Informação</b>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-CODING-00FFFF?style=for-the-badge&logo=appveyor&logoColor=black&color=121212" alt="Status" />
+  <img src="https://img.shields.io/badge/LANGUAGES-PYTHON%20%7C%20JS-00FFFF?style=for-the-badge&logo=python&logoColor=00FFFF&color=121212" alt="Linguagens" />
+  <img src="https://img.shields.io/badge/INTERESTS-OSINT%20%7C%20INFOSEC-00FFFF?style=for-the-badge&logo=linux&logoColor=00FFFF&color=121212" alt="Interesses" />
+</p>
+
+---
+
+### 💀 Sobre Mim
+
+Sou um entusiasta da tecnologia e segurança da informação, com foco em inteligência de fontes abertas (OSINT) e desenvolvimento de ferramentas ágeis para terminais mobile. Transformo ideias complexas em códigos eficientes.
+
+### 🛠️ Tecnologias e Ambiente
+
+- **Linguagens de Programação:** Python e Vanilla JavaScript
+- **Área de Atuação:** Front-end, Back-end e automação de auditoria web
+- **Ambiente Mobile / IDE:** Termux, WebCode e Qamar IDE
+
+---
+
+### 📊 Estatísticas
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Dkkkkkkkkk&show_icons=true&theme=transparent&hide_border=true&title_color=00FFFF&text_color=FFFFFF&icon_color=00FFFF" alt="Estatísticas do GitHub" />
+</p>
+
+---
+
+<p align="center">
+  <i>"Hack the world or become part of the code."</i>
+</p>
+
+</div>
