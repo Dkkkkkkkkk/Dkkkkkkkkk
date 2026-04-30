@@ -1,9 +1,11 @@
 <div align="center">
 
-<h1 align="center"><b> FERNANDES.DEV </b></h1>
+<br>
+<h1 align="center"><b>FERNANDES.DEV</b></h1>
+<br>
 
 <p align="center">
-  <b>Front-end & Back-end | Segurança da Informação</b>
+  <b>Desenvolvedor Full-Stack | Entusiasta de OSINT & InfoSec</b>
 </p>
 
 <p align="center">
@@ -12,30 +14,43 @@
   <img src="https://img.shields.io/badge/INTERESTS-OSINT%20%7C%20INFOSEC-00FFFF?style=for-the-badge&logo=linux&logoColor=00FFFF&color=121212" alt="Interesses" />
 </p>
 
----
+<br>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
+<br>
 
-### 💀 Sobre Mim
+<br>
+<img src="https://media.giphy.com/media/oB9qxWZw7MSZO/giphy.gif" width="280px" style="border-radius: 15px; border: 2px solid #00FFFF;" alt="Green Ranger Dragonzord">
+<br>
+<i>"It's Morphin Time! Dragonzord Power."</i>
+<br><br>
 
-Sou um entusiasta da tecnologia e segurança da informação, com foco em inteligência de fontes abertas (OSINT) e desenvolvimento de ferramentas ágeis para terminais mobile. Transformo ideias complexas em códigos eficientes.
+<br>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
+<br>
+## 💀 Módulos de Operação 💀
 
-### 🛠️ Tecnologias e Ambiente
+<div align="left" style="display: inline-block; text-align: left;">
 
-- **Linguagens de Programação:** Python e Vanilla JavaScript
-- **Área de Atuação:** Front-end, Back-end e automação de auditoria web
-- **Ambiente Mobile / IDE:** Termux, WebCode e Qamar IDE
+- 💻 **`[ 🧠 RECON ]`** > *Análise e desenvolvimento Front-end & Back-end.*
+- 🛡️ **`[ 🛰️ OSINT ]`** > *Criação de ferramentas de inteligência automatizada.*
+- 📱 **`[ 👾 MOBILE ]`** > *Auditoria e automação em ambiente Termux/Mobile.*
 
----
+</div>
 
-### 📊 Estatísticas
+<br>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
+<br>
 
+## 📊 Métricas do Sistema 📊
+
+<br>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dkkkkkkkkk&show_icons=true&theme=transparent&hide_border=true&title_color=00FFFF&text_color=FFFFFF&icon_color=00FFFF" alt="Estatísticas do GitHub" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Dkkkkkkkkk&show_icons=true&theme=react&hide_border=true&title_color=00FFFF&text_color=FFFFFF&icon_color=00FFFF&bg_color=121212" alt="Estatísticas de Dkkkkkkkkk" />
 </p>
-
----
+<br>
 
 <p align="center">
-  <i>"Hack the world or become part of the code."</i>
+  <sub>Fernandes.dev | Protocolo Dragonzord | Desenvolvido com 💻</sub>
 </p>
 
 </div>
